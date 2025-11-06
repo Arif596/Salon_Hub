@@ -1,0 +1,150 @@
+/* ===== Navbar Container ===== */
+.salon-navbar {
+    background: linear-gradient(135deg, #007bff, #b84dc4);
+    border-radius: 1.5rem;
+    width: 95%;
+    max-width: 1200px;
+    transition: all 0.3s ease;
+}
+
+.salon-navbar:hover {
+    transform: translateY(-2px);
+}
+.nav-item.dropdown img {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid #1e14a7;
+    transition: transform 0.3s ease, border 0.3s ease;
+}
+.nav-item.dropdown .dropdown-menu {
+    min-width: 120px;
+    border: none;
+    box-shadow: none;
+    padding: 0.5rem 0;
+    text-align: left;
+    color: #212121;
+    border-radius: 15px;
+}
+
+.nav-item.dropdown .dropdown-item {
+    color: #393535;
+    padding: 8px 20px;
+    white-space: nowrap;
+    transition: background 0.3s ease, color 0.3s ease;
+    background-color: transparent;
+}
+
+/* .nav-item.dropdown .dropdown-item:hover {
+    background-color: rgba(255, 229, 127, 0.2);
+    color: #7fff9f;
+} */
+.nav-item.dropdown img:hover {
+    transform: scale(1.1);
+    border-color: #ffe57f;
+    /* highlight color */
+}
+/* ===== Sticky Navbar ===== */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+/* ===== Logo Styling ===== */
+.salon-logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #fff;
+    padding: 4px;
+    transition: transform 0.3s ease;
+}
+
+.salon-logo:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* ===== Brand Text ===== */
+.navbar-brand {
+    color: #fff !important;
+    letter-spacing: 0.5px;
+}
+
+.text-highlight {
+    color: #ffe57f;
+}
+
+/* ===== Nav Links ===== */
+.nav-link {
+    color: #f8f9fa !important;
+    position: relative;
+    transition: color 0.3s ease;
+    padding-bottom: 6px;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    width: 0;
+    background-color: #ffe57f;
+    transition: width 0.3s ease;
+    border-radius: 2px;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: #ffe57f !important;
+}
+
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* ===== Login Button ===== */
+.login-btn {
+    background-color: #fff !important;
+    color: #007bff !important;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #e3f2fd !important;
+    transform: scale(1.05);
+}
+
+.active-login {
+    background-color: #ffe57f !important;
+    color: #212121 !important;
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+    .salon-navbar {
+        border-radius: 0;
+        width: 100%;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        margin-top: 1rem;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+    }
+
+    .login-btn {
+        width: 100%;
+    }
+}

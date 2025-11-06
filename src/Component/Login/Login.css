@@ -1,0 +1,284 @@
+/* ===== Login Page Styling ===== */
+
+.bg-gradient {
+    background: linear-gradient(135deg, #e3f2fd, #f8bbd0);
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    /* Prevent vertical scroll */
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Login Card Container ===== */
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Heading ===== */
+.login-title {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.login-subtitle {
+    font-size: 0.95rem;
+    color: #6c757d;
+    text-align: center;
+    margin-bottom: 1.8rem;
+}
+
+/* ===== Form Controls ===== */
+.form-floating label {
+    color: #6c757d;
+}
+
+.form-control {
+    border-radius: 1rem;
+    padding: 0.9rem;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* ===== Button Styling ===== */
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+    border-radius: 0.75rem;
+    width: 100%;
+    padding: 0.75rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    transform: scale(1.03);
+}
+
+/* ===== Links & Text ===== */
+.text-primary {
+    color: #007bff !important;
+}
+
+.text-primary:hover {
+    text-decoration: underline;
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-top: 0.5rem;
+}
+
+.forgot-password:hover {
+    color: #007bff;
+}
+
+/* ===== Divider ===== */
+.divider {
+    text-align: center;
+    margin: 1.5rem 0;
+    color: #6c757d;
+    position: relative;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background-color: #ddd;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+/* ===== Role Buttons Styling ===== */
+.role-btn {
+    white-space: nowrap;
+    /* prevent text from wrapping */
+    min-width: 130px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.role-btn:hover {
+    transform: scale(1.05);
+}
+
+.active-role {
+    box-shadow: 0 0 12px rgba(0, 123, 255, 0.5);
+}
+
+/* ✅ Fix alignment so buttons stay in one row */
+.role-buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: nowrap;
+    /* prevent wrapping to next line */
+}
+
+/* ===== Enhanced Responsive Design ===== */
+@media (max-width: 576px) {
+    .login-container {
+        padding: 1.5rem;
+        border-radius: 1rem;
+        margin: 1rem;
+        
+        max-width: calc(100% - 2rem);
+    }
+
+    .login-title {
+        font-size: 1.4rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .login-subtitle {
+        font-size: 0.85rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .form-control {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .form-floating label {
+        font-size: 0.85rem;
+    }
+
+    .form-floating>.form-control:focus~label,
+    .form-floating>.form-control:not(:placeholder-shown)~label {
+        transform: scale(0.85) translateY(-0.9rem) translateX(0.15rem);
+    }
+
+    .btn-primary {
+        padding: 0.65rem;
+        font-size: 0.9rem;
+    }
+
+    .forgot-password {
+        font-size: 0.8rem;
+        margin-top: 0.4rem;
+    }
+
+    .divider {
+        margin: 1.2rem 0;
+        font-size: 0.85rem;
+    }
+
+    /* Reduce spacing between form elements */
+    .form-floating {
+        margin-bottom: 0.8rem;
+    }
+
+    /* Role buttons adjustments */
+    .role-buttons-container {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 0.8rem;
+    }
+
+    .role-btn {
+        min-width: 110px;
+        padding: 0.5rem 0.8rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Extra small devices (phones under 400px) */
+@media (max-width: 450px) {
+    .login-container {
+        padding: 0.8rem 0.6rem;
+        margin: 0.5rem;
+        max-height: 95vh;
+        overflow-y: auto;
+    }
+
+    .login-title {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+        text-align: center;
+    }
+
+    .login-subtitle {
+        font-size: 0.75rem;
+        margin-bottom: 0.8rem;
+        text-align: center;
+    }
+
+    .form-control {
+        padding: 0.5rem 0.4rem;
+        font-size: 0.85rem;
+    }
+
+    .form-floating label {
+        font-size: 0.75rem;
+    }
+
+    .btn-primary {
+        padding: 0.5rem 0.4rem;
+        font-size: 0.85rem;
+    }
+
+    .forgot-password {
+        font-size: 0.75rem;
+        margin-top: 0.3rem;
+        display: inline-block;
+        /* ensure it stays visible */
+    }
+
+    .form-check {
+        font-size: 0.75rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .divider {
+        margin: 1rem 0;
+        font-size: 0.75rem;
+    }
+
+    .role-buttons-container {
+        flex-wrap: wrap;
+        gap: 6px;
+        justify-content: center;
+        margin-bottom: 0.8rem;
+    }
+
+    .role-btn {
+        min-width: 90px;
+        font-size: 0.75rem;
+        padding: 0.4rem 0.6rem;
+        white-space: nowrap;
+    }
+}
