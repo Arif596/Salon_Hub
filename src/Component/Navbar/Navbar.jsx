@@ -2,8 +2,8 @@ import React from "react";
 import { motion } from "framer-motion";
 import "./Navbar.css";
 import { NavLink } from "react-router-dom";
-import SalonLogo from "../../assets/salon-logo.png"; // your logo
-import UserAvatar from "../../assets/avatar.png"; // create a default avatar
+import SalonLogo from "../../assets/salon-logo.png"; 
+import UserAvatar from "../../assets/avatar.png";
 import { NavLinksByRole } from "../../Constants/NavLinks.js";
 
 export default function Navbar({ onLogout, role }) {

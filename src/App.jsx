@@ -7,18 +7,19 @@ import Home from "./Pages/Home/Home";
 import About from "./Pages/About/About";
 import AdminDashboard from "./Pages/Admin/AdminDasboard/AdminDashboard";
 import AdminSalon from "./Pages/SalonAdmin/AdminSalon/AdminSalon";
+import Footer from "./Pages/Footer/Footer";
 
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [userRole, setUserRole] = useState(null);
- const HandleLogin = (username, password, role) => {
-  if (username === "user" && password === "12345" && role === "user") {
+ const HandleLogin = (username, password) => {
+  if (username === "user" && password === "12345") {
     setIsAuthenticated(true);
     setUserRole("user");
-  } else if (username === "admin" && password === "admin123" && role === "admin") {
+  } else if (username === "admin" && password === "admin123") {
     setIsAuthenticated(true);
     setUserRole("admin");
-  } else if (username === "salonAdmin" && password === "salon123" && role === "salonAdmin") {
+  } else if (username === "salonAdmin" && password === "salon123") {
     setIsAuthenticated(true);
     setUserRole("salonAdmin");
   } else {
@@ -43,7 +44,7 @@ function App() {
           <>
             {isAuthenticated&&userRole === "user" && (
               <>
-                <Route path="/home" element={<Home />} />
+                <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} />
               </>
             )}
@@ -63,6 +64,7 @@ function App() {
             )}
           </>
       </Routes>
+        {isAuthenticated && userRole === "user" && <Footer />}
     </>
   );
 }

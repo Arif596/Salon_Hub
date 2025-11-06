@@ -1,0 +1,151 @@
+/* ===== Footer Base ===== */
+.footer {
+    background: linear-gradient(135deg, #1e1e2f, #2b2b3d);
+    color: #ccc;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ===== Gradient Text ===== */
+.text-gradient {
+    background: linear-gradient(to right, #9333ea, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== Footer Buttons ===== */
+.footer-btn {
+    background: #ec4899;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-btn:hover {
+    background: linear-gradient(to right, #9333ea, #ec4899);
+    transform: translateY(-3px);
+}
+
+/* ===== Links ===== */
+.footer-link {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #ec4899;
+}
+
+/* ===== Social Icons ===== */
+.social-link {
+    font-size: 1.3rem;
+    color: #ccc;
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.social-link:hover {
+    color: #ec4899;
+    transform: translateY(-4px) rotate(8deg);
+}
+
+.footer ul li {
+    position: relative;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.footer ul li::before {
+    content: "\f285";
+    /* Bootstrap "chevron-right" */
+    font-family: "bootstrap-icons";
+    position: absolute;
+    left: -20px;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+    color: #ec4899;
+}
+
+.footer ul li:hover {
+    color: #fff;
+    transform: translateX(5px);
+}
+
+.footer ul li:hover::before {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer .container>.row>div {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -50%;
+    width: 200%;
+    height: 3px;
+    background: linear-gradient(90deg, #9333ea, #ec4899, #9333ea);
+    animation: moveLine 5s linear infinite;
+}
+
+@keyframes moveLine {
+    0% {
+        left: -50%;
+    }
+
+    100% {
+        left: 50%;
+    }
+}
+.footer h5,
+.footer h6 {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 6px;
+    margin-bottom: 16px;
+}
+
+.footer h5::after,
+.footer h6::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 45px;
+    height: 3px;
+    background: linear-gradient(to right, #9333ea, #ec4899);
+    border-radius: 2px;
+    transition: width 0.4s ease;
+}
+
+.footer h5:hover::after,
+.footer h6:hover::after {
+    width: 100px;
+}

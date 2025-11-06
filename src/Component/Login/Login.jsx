@@ -3,20 +3,20 @@ import { motion } from "framer-motion";
 import Config from "../../Data/Config.json";
 import "./Login.css";
 export default function Login({ onLogin }) {
-  const [role, setRole] = useState("user"); // default role
+  // const [role, setRole] = useState("user"); // default role
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    onLogin(username, password, role);
+    onLogin(username, password);
   };
 
   return (
     <div className="container-fluid vh-100 d-flex align-items-center justify-content-center bg-gradient">
       <div
         className="row w-100 login-container shadow-lg rounded-4 overflow-hidden"
-        style={{ maxWidth: "950px", }}
+        style={{ maxWidth: "950px" }}
       >
         {/* Left Image Section */}
         <motion.div
@@ -49,7 +49,7 @@ export default function Login({ onLogin }) {
           </div>
 
           {/* Role Buttons */}
-          <div className="role-buttons-container mb-4">
+          {/* <div className="role-buttons-container mb-4">
             {["user", "admin", "salonAdmin"].map((r) => (
               <button
                 key={r}
@@ -66,7 +66,7 @@ export default function Login({ onLogin }) {
                   : "Salon Admin"}
               </button>
             ))}
-          </div>
+          </div> */}
 
           {/* Login Form */}
           <form onSubmit={handleSubmit}>
