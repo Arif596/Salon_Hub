@@ -1,0 +1,50 @@
+.email-business{
+    text-align: center;
+    color: rgb(147 51 234);
+}
+/* ===== Contact Section ===== */
+.contact-section {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* ===== Left Gradient Info Section ===== */
+.contact-info {
+    background: linear-gradient(135deg, #9333ea, #ec4899);
+    color: #fff;
+}
+
+.contact-info h2 {
+    font-size: 1.75rem;
+}
+
+.contact-info i {
+    /* background-color: rgba(255, 255, 255, 0.15);
+    padding: 2px; */
+    border-radius: 50%;
+}
+
+.contact-info small {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ===== Form Section ===== */
+form label {
+    color: #444;
+}
+
+form .form-control:focus {
+    border-color: #ec4899;
+    box-shadow: 0 0 0 0.2rem rgba(236, 72, 153, 0.2);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #9333ea, #ec4899);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #ec4899, #9333ea);
+    transform: translateY(-2px);
+}

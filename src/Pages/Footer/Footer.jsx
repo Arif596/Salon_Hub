@@ -32,12 +32,12 @@ function Footer() {
           <div className="col-md-2">
             <h6 className="fw-bold mb-3 text-white">Salon Services</h6>
             <ul className="list-unstyled small">
-              <li>› Haircut & Styling</li>
-              <li>› Facial & Skin Care</li>
-              <li>› Hair Coloring</li>
-              <li>› Beard Grooming</li>
-              <li>› Waxing Services</li>
-              <li>› Bridal Makeup</li>
+              <li> Haircut & Styling</li>
+              <li> Facial & Skin Care</li>
+              <li> Hair Coloring</li>
+              <li> Beard Grooming</li>
+              <li> Waxing Services</li>
+              <li> Bridal Makeup</li>
             </ul>
           </div>
 

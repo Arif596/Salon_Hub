@@ -8,6 +8,8 @@ import About from "./Pages/About/About";
 import AdminDashboard from "./Pages/Admin/AdminDasboard/AdminDashboard";
 import AdminSalon from "./Pages/SalonAdmin/AdminSalon/AdminSalon";
 import Footer from "./Pages/Footer/Footer";
+import Contact from "./Pages/Contact/Contact";
+import Service from "./Pages/Service/Service";
 
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -46,6 +48,8 @@ function App() {
               <>
                 <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} />
+                <Route path="/contact" element={<Contact/>}/>
+                <Route path="/service"element={<Service/>}/>
               </>
             )}
 

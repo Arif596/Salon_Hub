@@ -1,0 +1,288 @@
+/* ===== About Page Styling ===== */
+
+.about-section {
+  background-color: #faf7fd;
+  color: #333;
+}
+
+/* ===== Gradient Text ===== */
+.text-gradient {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Underline ===== */
+.underline {
+  width: 70px;
+  height: 3px;
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  border-radius: 3px;
+}
+
+/* ===== Offer Cards ===== */
+.offer-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(147, 51, 234, 0.08);
+}
+
+.offer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(147, 51, 234, 0.2);
+  border-color: #ec4899;
+}
+
+/* ===== Offer Card Text ===== */
+.offer-card h5 {
+  color: #9333ea;
+}
+
+.offer-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* ===== Section Titles ===== */
+h1,
+h3 {
+  font-weight: 700;
+  color: #222;
+}
+
+/* ===== Image Styling ===== */
+.about-section img {
+  border-radius: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-section img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(147, 51, 234, 0.3);
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+  .about-section {
+    text-align: center;
+  }
+
+  .about-section img {
+    width: 90%;
+  }
+
+  .offer-card {
+    padding: 1.5rem;
+  }
+
+  .underline {
+    margin: 0 auto;
+  }
+}
+.vision-section {
+  background-color: #ffe6f2;
+  /* Light pink background */
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.vision-section:hover {
+  background-color: #ffd6ec;
+  /* Slightly deeper pink on hover */
+  transform: translateY(-2px);
+}
+
+.underline {
+  width: 80px;
+  height: 4px;
+  background-color: #ec4899;
+  /* Pink accent */
+  border-radius: 2px;
+}
+.mission-section {
+  background-color: #ffe6f2;
+  /* Light pink background */
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.mission-section:hover {
+  background-color: #ffd6ec;
+  /* Slightly deeper pink on hover */
+  transform: translateY(-2px);
+}
+
+/* Reuse same underline */
+.underline {
+  width: 130px;
+  height: 4px;
+  background-color: #ec4899;
+  border-radius: 2px;
+}
+.why-choose-section {
+  background-color: #fff5fa;
+  /* very light pink */
+  border-radius: 15px;
+}
+
+.choose-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(236, 72, 153, 0.15);
+}
+
+.choose-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(236, 72, 153, 0.15);
+}
+
+.text-pink {
+  color: #ec4899;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.underline {
+  width: 80px;
+  height: 4px;
+  background-color: #ec4899;
+  border-radius: 2px;
+}
+.commitment-section {
+  background-color: #fff;
+  border-top: 1px solid rgba(236, 72, 153, 0.15);
+  border-bottom: 1px solid rgba(236, 72, 153, 0.15);
+  border-radius: 12px;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.commitment-section p {
+  line-height: 1.8;
+}
+
+.commitment-section h3 {
+  font-weight: 700;
+}
+
+.commitment-section .text-gradient {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.reviews-section {
+  background-color: #fff5f8;
+  border-radius: 16px;
+  padding: 4rem 0;
+}
+
+.review-card {
+  background: #ffffff;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.cummunity-section {
+  background-color: #ec4899;
+}
+.community-section {
+  background-color: #ffeef4;
+  /* very light pink */
+}
+
+.community-section .container {
+  background: #ffffff;
+  border-radius: 20px;
+  max-width: 800px;
+}
+
+/* ===== Gradient Text (used on first button) ===== */
+.appointBtn {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.appointBtn:hover {
+  background: linear-gradient(90deg, #ec4899, #9333ea);
+  transform: translateY(-3px);
+}
+
+/* ===== Contact Button ===== */
+.contact-btn {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: linear-gradient(90deg, #ec4899, #9333ea);
+  transform: translateY(-3px);
+}
+.community-section {
+  background-color: #ffeef4;
+  /* very light pink */
+}
+
+.community-section .container {
+  background: #ffffff;
+  border-radius: 20px;
+  max-width: 800px;
+}
+
+/* Gradient text for first button */
+.gradient-text {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.gradient-text:hover {
+  background: linear-gradient(90deg, #ec4899, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border-color: #9333ea;
+  transform: translateY(-3px);
+}
+
+/* Contact button */
+.contact-btn {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: linear-gradient(90deg, #ec4899, #9333ea);
+  transform: translateY(-3px);
+}
+
+/* Thank-you text */
+.thankyou-text {
+  color: #333;
+}
+
+.text-pink {
+  color: #ec4899;
+}

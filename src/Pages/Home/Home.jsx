@@ -35,6 +35,7 @@ function Home() {
             background: "linear-gradient(to right, #9333ea, #ec4899)",
           }}
         >
+          <i className="bi bi-calendar-check  me-2"></i>
           Book Salon Appointment Now
         </button>
       </section>
@@ -161,6 +162,7 @@ function Home() {
           through <span className="text-pink fw-semibold">SalonHub</span>.
         </p>
         <button className="btn btn-lg text-white fw-semibold rounded-pill px-5 py-3 shadow cta-btn">
+          <i className="bi bi-calendar-check  me-2"></i>
           Book Your Favorite Salon Now!
         </button>
         <p className="mt-3 text-muted small">

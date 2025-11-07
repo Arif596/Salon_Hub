@@ -1,0 +1,148 @@
+/* ===== General Layout ===== */
+.service-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.service-icon {
+    font-size: 2rem;
+    color: #6f42c1;
+    /* Bootstrap purple */
+}
+
+/* ===== Explore Card ===== */
+.explore-card {
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.explore-card:hover {
+    background-color: #f3e8ff;
+    transform: translateY(-5px);
+}
+
+.text-purple {
+    color: #6f42c1;
+}
+
+/* ===== Image Cards ===== */
+.service-image-card {
+    display: flex;
+    flex-direction: column;
+    transition: all 0.4s ease;
+    background-color: #fff;
+    position: relative;
+}
+
+.service-image-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.image-wrapper {
+    overflow: hidden;
+    height: 200px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.service-image-card:hover .image-wrapper img {
+    transform: scale(1.08);
+}
+
+/* ===== Buttons Consistency ===== */
+.service-image-card .btn {
+    background: linear-gradient(90deg, #7b2ff7, #9a4eff);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.service-image-card .btn:hover {
+    background: linear-gradient(90deg, #9a4eff, #7b2ff7);
+    transform: translateY(-2px);
+}
+
+.service-image-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.service-image-card .card-title {
+    color: #6f42c1;
+}
+
+.service-image-card p {
+    min-height: 70px;
+}
+.badge {
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 30px;
+    padding: 6px 12px;
+}
+
+.badge:hover {
+    background-color: #ffe6f2 !important;
+    color: #d63384 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(255, 192, 203, 0.5);
+}
+.booking-section {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #ffe6f0;
+    /* light pink background */
+    border-radius: 20px;
+    color: #333;
+    transition: all 0.3s ease;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Hover lift for the entire section */
+.booking-section:hover {
+    box-shadow: 0 0 25px rgba(255, 182, 193, 0.5);
+    transform: translateY(-3px);
+}
+
+/* Blue salon-style button */
+.appoint-button {
+    background: linear-gradient(90deg, #7b2ff7, #9a4eff) !important;
+    /* SalonHub blue */
+    color: #fff !important;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease-in-out;
+    padding: 10px 30px;
+}
+
+/* Button hover */
+.appoint-button:hover {
+    background-color: #3399ff;
+    /* lighter blue on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+    color: #fff;
+}
+
+/* Booking features under button */
+.booking-features {
+    font-size: 1rem;
+    color: #333;
+    margin-top: 15px;
+    font-weight: 500;
+}

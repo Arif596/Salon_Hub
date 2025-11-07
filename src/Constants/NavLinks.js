@@ -15,11 +15,12 @@ export const NavLinksByRole = {
     { name: "Customer Management", path: "/customers" },
   ],
   user: [
-    { name: "Salon Discovery", path: "/discover" },
-    { name: "Service Booking", path: "/booking" },
-    { name: "Real-time Status", path: "/status" },
-    { name: "Reviews & Ratings", path: "/reviews" },
+    { name: "Home", path: "/" },
+    { name: "Salon Discovery", path: "/service" },
+    { name: "About", path: "/about" },
+    // { name: "Real-time Status", path: "/status" },
+    { name: "Contact Us", path: "/contact" },
     { name: "Appointment History", path: "/history" },
-    { name: "Notifications", path: "/notifications" },
+    // { name: "Notifications", path: "/notifications" },
   ],
 };

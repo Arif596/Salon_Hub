@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Hair Cut & Styling",
+    "description": "Professional haircut services from classic to modern styles. Includes washing, trimming, and styling for men and women. Book your haircut appointment online.",
+    "tags": ["haircut", "hair styling", "trimming", "salon haircut"],
+    "buttonText": "Hair Cut & Styling",
+    "icon": "bi-scissors",
+    "image": "/image/pic1.jpg"
+  },
+  {
+    "title": "Shaving (Clean/Traditional)",
+    "description": "Traditional clean shave with razor and hot towel treatment. Includes pre-shave oil and post-shave care for smooth, irritation-free skin.",
+    "tags": ["clean shave", "traditional shave", "razor shave", "barber shave"],
+    "buttonText": "Shaving (Clean/Traditional)",
+    "icon": "bi-razor",
+    "image": "/image/pic2.jpg"
+  },
+  {
+    "title": "Hair Coloring Services",
+    "description": "Professional hair coloring services including global color, highlights, balayage, and gray coverage. Use premium hair colors for best results.",
+    "tags": ["hair color", "highlights", "gray coverage", "hair dye"],
+    "buttonText": "Hair Coloring Services",
+    "icon": "bi-palette",
+    "image": "/image/Pic3.jpg"
+  },
+  {
+    "title": "Facial & Skincare",
+    "description": "Rejuvenating facial treatments and skincare designed to cleanse, hydrate, and refresh your skin. Perfect for all skin types.",
+    "tags": ["facial", "skincare", "deep cleanse", "hydration"],
+    "buttonText": "Facial & Skincare",
+    "icon": "bi-droplet-half",
+    "image": "/image/pic4.jpg"
+  },
+  {
+    "title": "Makeup Services",
+    "description": "Get professional makeup for parties, weddings, and photo sessions. Includes foundation, contouring, and eye makeup.",
+    "tags": ["bridal makeup", "party makeup", "eye makeup", "makeup artist"],
+    "buttonText": "Makeup Services",
+    "icon": "bi-brush",
+    "image": "/image/pic5.jpg"
+  },
+  {
+    "title": "Massage & Relaxation",
+    "description": "Relaxing full-body and head massages that relieve stress, improve circulation, and promote relaxation.",
+    "tags": ["massage", "spa", "relaxation", "therapy"],
+    "buttonText": "Massage & Relaxation",
+    "icon": "bi-flower3",
+    "image": "/image/pic6.jpg"
+  }
+]

@@ -1,11 +1,13 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import Config from "../../Data/Config.json";
+import "bootstrap-icons/font/bootstrap-icons.css"; // Import Bootstrap icons
 import "./Login.css";
+
 export default function Login({ onLogin }) {
-  // const [role, setRole] = useState("user"); // default role
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -48,56 +50,59 @@ export default function Login({ onLogin }) {
             <p className="text-muted">Login to manage your salon bookings</p>
           </div>
 
-          {/* Role Buttons */}
-          {/* <div className="role-buttons-container mb-4">
-            {["user", "admin", "salonAdmin"].map((r) => (
-              <button
-                key={r}
-                type="button"
-                className={`btn role-btn ${
-                  role === r ? "btn-primary active-role" : "btn-outline-primary"
-                } rounded-pill fw-semibold px-4`}
-                onClick={() => setRole(r)}
-              >
-                {r === "user"
-                  ? "User"
-                  : r === "admin"
-                  ? "Admin"
-                  : "Salon Admin"}
-              </button>
-            ))}
-          </div> */}
-
-          {/* Login Form */}
           <form onSubmit={handleSubmit}>
-            <div className="mb-3">
+            {/* Username Field */}
+            <div className="mb-3 position-relative">
               <label htmlFor="username" className="form-label fw-semibold">
                 Username
               </label>
-              <input
-                type="text"
-                id="username"
-                className="form-control rounded-3"
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
-                placeholder="Enter your username"
-              />
+              <div className="input-group">
+                <span className="input-group-text bg-white">
+                  <i className="bi bi-person-fill text-muted"></i>
+                </span>
+                <input
+                  type="text"
+                  id="username"
+                  className="form-control rounded-end-3"
+                  value={username}
+                  onChange={(e) => setUsername(e.target.value)}
+                  placeholder="Enter your username"
+                />
+              </div>
             </div>
 
-            <div className="mb-3">
+            {/* Password Field */}
+            <div className="mb-3 position-relative">
               <label htmlFor="password" className="form-label fw-semibold">
                 Password
               </label>
-              <input
-                type="password"
-                id="password"
-                className="form-control rounded-3"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder="Enter your password"
-              />
+              <div className="input-group">
+                <span className="input-group-text bg-white">
+                  <i className="bi bi-lock-fill text-muted"></i>
+                </span>
+                <input
+                  type={showPassword ? "text" : "password"}
+                  id="password"
+                  className="form-control"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  placeholder="Enter your password"
+                />
+                <span
+                  className="input-group-text bg-white"
+                  onClick={() => setShowPassword(!showPassword)}
+                  style={{ cursor: "pointer" }}
+                >
+                  <i
+                    className={`bi ${
+                      showPassword ? "bi-eye-slash-fill" : "bi-eye-fill"
+                    } text-muted`}
+                  ></i>
+                </span>
+              </div>
             </div>
 
+            {/* Remember & Forgot */}
             <div className="d-flex justify-content-between align-items-center mb-3">
               <div className="form-check">
                 <input
@@ -117,6 +122,7 @@ export default function Login({ onLogin }) {
               </a>
             </div>
 
+            {/* Login Button */}
             <motion.button
               type="submit"
               whileHover={{ scale: 1.05 }}
