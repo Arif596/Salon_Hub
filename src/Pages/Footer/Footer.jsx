@@ -59,7 +59,7 @@ function Footer() {
           <div className="col-md-2">
             <h6 className="fw-bold mb-3 text-white">Contact & Support</h6>
             <p className="small mb-1">
-              <i className="bi bi-geo-alt-fill me-2 text-pink"></i>Lahore, Punjab, Pakistan
+              <i className="bi bi-geo-alt-fill me-1 text-pink"></i>Lahore, Punjab Pakistan
             </p>
             <p className="small mb-1">
               <i className="bi bi-telephone-fill me-2 text-pink"></i>+92 300 1234567
